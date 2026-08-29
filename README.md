@@ -1,52 +1,95 @@
-# 🛴 Urban Scooter — Testes de Software
+# 🛴 QA Urban Scooter Testing
 
-Projeto de testes manuais desenvolvido durante minha formação em **Quality Assurance (QA) na TripleTen**, utilizando diferentes abordagens de teste em uma aplicação de aluguel de scooters.
+Projeto de testes manuais realizado durante minha formação em Quality Assurance (QA) na TripleTen, com foco na análise, planejamento e execução de testes em uma aplicação de aluguel de scooters.
 
-O projeto contempla **análise e design de testes, testes de aplicação web, testes mobile e testes de API**, com documentação dos cenários, resultados e problemas identificados.
+O projeto contempla três frentes de testes: **Web, Mobile e API**, com documentação dos cenários de teste, resultados das execuções realizadas e problemas identificados.
+
+## 🎯 Objetivo
+
+Aplicar técnicas de análise e design de testes para avaliar diferentes funcionalidades da aplicação Urban Scooter, considerando requisitos funcionais, regras de negócio, interface e comportamento esperado.
+
+## 🧪 Escopo de testes
+
+### 🌐 Testes Web
+
+Testes funcionais e de interface realizados na aplicação web, contemplando:
+
+- Análise e validação de campos de formulário
+- Cenários positivos e negativos
+- Classes de equivalência
+- Análise de valores-limite
+- Testes funcionais
+- Testes de interface (UI)
+- Testes cross-browser
+- Identificação e documentação de defeitos
+
+**Resultado:** 93 casos de teste executados e 11 defeitos identificados e registrados no Jira.
+
+[📄 Ver documentação dos testes Web](test-cases/web-testing.md)
 
 ---
 
-## 📌 Objetivo
+### 📱 Testes Mobile
 
-Aplicar na prática conceitos de Quality Assurance, desde a análise dos requisitos e modelagem dos casos de teste até a execução dos testes e registro de problemas encontrados.
+Modelagem de casos de teste para a aplicação mobile Urban Scooter, contemplando:
 
-O projeto foi dividido em três frentes:
+- Login e senha
+- Lista de pedidos
+- Filtros
+- Aceite e conclusão de pedidos
+- Notificações
+- Falha de conexão com a internet
+- Orientação da tela
+- Validação de layout e interface
 
-- 🌐 Testes da aplicação Web
-- 📱 Testes da aplicação Mobile
-- 🔌 Testes de API
+Foram elaborados **106 casos de teste**.
+
+A execução dos testes não foi realizada devido a um erro crônico no aplicativo disponibilizado para o projeto. Conforme orientação recebida durante a formação, a etapa foi concluída com a modelagem dos casos de teste.
+
+[📄 Ver documentação dos testes Mobile](test-cases/mobile-testing.md)
 
 ---
 
-## 🧪 Escopo do projeto
+### 🔌 Testes de API
 
-Durante o projeto foram trabalhadas diferentes técnicas e tipos de teste, incluindo:
+Testes realizados na API do Urban Scooter, com foco nos requisitos relacionados ao gerenciamento de entregadores.
+
+Foram utilizados:
+
+- Requisições HTTP
+- JSON
+- Validação de códigos de status
+- Validação de respostas da API
+- Cenários positivos e negativos
+- Análise da documentação da API
+- Registro de defeitos no Jira
+
+**Resultado:** 44 casos de teste executados, sendo 25 aprovados e 19 com falha.
+
+[📄 Ver documentação dos testes de API](test-cases/api-testing.md)
+
+## 🛠️ Ferramentas e tecnologias
+
+`Jira` `Postman` `JSON` `SQL` `Android Studio` `DevTools` `Figma` `Google Sheets` `Chrome` `Opera`
+
+## 🧠 Competências desenvolvidas
 
 - Análise de requisitos
-- Design de casos de teste
+- Planejamento e design de testes
+- Elaboração de casos de teste
 - Testes funcionais
 - Testes positivos e negativos
-- Testes de interface (UI)
-- Testes de comportamento
-- Validação de regras de negócio
+- Testes de UI
+- Testes Web e Mobile
 - Testes de API
-- Validação de códigos de resposta HTTP
-- Validação de parâmetros e dados de entrada
-- Testes de cenários de erro
-- Testes em dispositivos móveis
-- Testes de diferentes estados da aplicação
-- Registro e acompanhamento de bugs
+- Classes de equivalência
+- Análise de valores-limite
+- Identificação e documentação de defeitos
+- Utilização do Jira para gerenciamento de bugs
+- Validação de dados utilizando SQL
 
----
+## 📚 Formação
 
-## 📂 Estrutura do projeto
+Projeto desenvolvido como parte do **Bootcamp de Analista de QA da TripleTen**.
 
-```text
-qa-urban-scooter-testing/
-│
-├── test-cases/
-│   ├── web-testing.md
-│   ├── mobile-testing.md
-│   └── api-testing.md
-│
-└── README.md
+Esta documentação apresenta um resumo das atividades realizadas durante a formação, sem reproduzir materiais proprietários, requisitos ou arquivos originais da plataforma.
